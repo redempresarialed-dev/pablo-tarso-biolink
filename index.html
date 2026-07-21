@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>Pablo Tarso</title>
+<meta name="description" content="Contenido de sanación interior, oración y propósito en Cristo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --burgundy:#7B1F3A;
+    --gold:#AD8716;
+    --gold-dark:#8C6D10;
+    --bg:#0F0C0D;
+    --card:#1A1517;
+    --text:#F2EDE6;
+    --text-soft:#B8AFA8;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:'Inter', sans-serif;
+    background:var(--bg);
+    background-image:radial-gradient(circle at 50% 0%, rgba(123,31,58,0.25), transparent 60%);
+    color:var(--text);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    padding:56px 20px;
+  }
+  .wrap{width:100%; max-width:440px; text-align:center;}
+  .avatar{
+    width:96px; height:96px;
+    border-radius:50%;
+    margin:0 auto 18px;
+    background:linear-gradient(135deg, var(--burgundy), #2a1013);
+    display:flex; align-items:center; justify-content:center;
+    border:2px solid var(--gold);
+  }
+  .cross{width:28px; height:40px; position:relative;}
+  .cross::before, .cross::after{content:''; position:absolute; background:var(--gold);}
+  .cross::before{width:4px; height:40px; left:12px;}
+  .cross::after{width:22px; height:4px; top:11px; left:3px;}
+  h1{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:26px;
+    margin-bottom:6px;
+  }
+  p.tagline{
+    color:var(--text-soft);
+    font-size:14.5px;
+    margin-bottom:36px;
+  }
+  .link-card{
+    display:block;
+    background:var(--card);
+    border:1px solid rgba(173,135,22,0.35);
+    border-radius:16px;
+    padding:20px 22px;
+    margin-bottom:16px;
+    text-decoration:none;
+    color:var(--text);
+    text-align:left;
+    transition:transform .15s ease, border-color .15s ease;
+  }
+  .link-card:hover{
+    transform:translateY(-2px);
+    border-color:var(--gold);
+  }
+  .link-eyebrow{
+    font-size:11.5px;
+    font-weight:600;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:6px;
+  }
+  .link-title{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:18px;
+    margin-bottom:4px;
+  }
+  .link-sub{
+    font-size:13.5px;
+    color:var(--text-soft);
+  }
+  footer{
+    margin-top:40px;
+    font-size:12px;
+    color:var(--text-soft);
+    opacity:.7;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="avatar"><div class="cross"></div></div>
+  <h1>Pablo Tarso</h1>
+  <p class="tagline">Sanación interior · Oración · Propósito en Cristo</p>
+
+  <a class="link-card" href="https://quiz-ebook-esclavitud-libertad.vercel.app" target="_blank" rel="noopener">
+    <div class="link-eyebrow">Quiz de 1 minuto</div>
+    <div class="link-title">📖 Descubre tu cadena principal</div>
+    <div class="link-sub">Guía completa en PDF · Descarga inmediata</div>
+  </a>
+
+  <a class="link-card" href="https://quiz-esclavitud-libertad.vercel.app" target="_blank" rel="noopener">
+    <div class="link-eyebrow">Programa guiado</div>
+    <div class="link-title">🕊️ Empieza tu transformación de 12 semanas</div>
+    <div class="link-sub">Acompañamiento semanal completo</div>
+  </a>
+
+  <footer>Contenido basado en la fe católica</footer>
+</div>
+</body>
+</html>
